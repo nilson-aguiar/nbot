@@ -14,7 +14,7 @@ COPY build/libs/*.jar /app/build/libs/
 
 FROM ${BUILD_STAGE} AS jar-source
 
-FROM mcr.microsoft.com/playwright/java:v1.65.1-noble
+FROM mcr.microsoft.com/playwright/java:v1.65.2-noble
 COPY --from=eclipse-temurin:25.0.5.1_2-jre /opt/java/openjdk /opt/java/openjdk
 ENV JAVA_HOME=/opt/java/openjdk
 ENV PATH="${JAVA_HOME}/bin:${PATH}"
